@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red de Apoyo Mutuo (RAM) | Bio-Coexistencia y Acción</title>
+    <!-- Carga del CDN de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Configuramos la fuente Inter y aseguramos que el fondo ocupe toda la vista */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8F4E5; /* Un color crema claro/arena para un toque natural */
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    </style>
+    <script>
+        // Configuración personalizada de Tailwind para colores inspirados en la naturaleza
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'ram-green': '#1E5631', /* Verde oscuro del bosque, fuerte */
+                        'ram-light': '#38A169', /* Verde más claro, de hoja */
+                        'ram-accent': '#2DD4BF', /* Azul verdoso vibrante (teal), juvenil */
+                        'ram-cream': '#F8F4E5',
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <!-- HERO SECTION: Fuerte y Orientada a la Misión -->
+    <div class="w-full py-16 px-4 sm:px-8 bg-ram-green text-white shadow-xl">
+        <div class="max-w-4xl mx-auto text-center">
+            <!-- Título Principal con un toque juvenil y natural -->
+            <h1 class="text-4xl sm:text-6xl font-extrabold mb-4 leading-tight">
+                <span class="text-ram-accent">RAM:</span> Uniendo la Naturaleza con la Acción Colectiva
+            </h1>
+            <!-- Subtítulo que resume la esencia -->
+            <p class="text-xl sm:text-2xl font-light opacity-90 mb-8">
+                Somos la <span class="font-bold">Red de Apoyo Mutuo</span>. Trabajamos por la bio-coexistencia, la justicia social y la horizontalidad.
+            </p>
+            
+            <!-- Botón CTA Primario -->
+            <a href="https://www.instagram.com/reddeapoyomutuo/" target="_blank" 
+               class="inline-block bg-ram-accent text-ram-green font-bold py-3 px-8 rounded-full shadow-lg hover:bg-ram-light hover:text-white transition duration-200 transform hover:scale-105">
+                ¡Conéctate con Nosotros en Instagram!
+            </a>
+        </div>
+    </div>
+
+    <!-- SECCIÓN DE PRINCIPIOS: Los 12 Pilares de RAM -->
+    <main class="max-w-6xl w-full p-6 sm:p-10">
+
+        <!-- Introducción a los Principios -->
+        <h2 class="text-3xl sm:text-4xl font-bold text-ram-green mb-10 text-center mt-8">
+            Nuestros 12 Principios Fundamentales
+        </h2>
+
+        <!-- Rejilla (Grid) de Principios - Se adapta de 1 a 3 columnas -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <!-- PRINCIPIO 1: APOYO MUTUO -->
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-ram-light transition duration-150 hover:shadow-xl">
+                <h3 class="text-xl font-bold text-ram-green mb-2 flex items-center">
+                    <span class="mr-2 text-ram-accent text-2xl">🤝</span> 1. Apoyo Mutuo
+                </h3>
+                <p class="text-gray-600">La colaboración es la base de la resiliencia colectiva. Satisfacemos necesidades mutuas, priorizando el bienestar común sobre el individualismo.</p>
+            </div>
+
+            <!-- PRINCIPIO 2: FRATERNIDAD PLURAL -->
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-ram-light transition duration-150 hover:shadow-xl">
+                <h3 class="text-xl font-bold text-ram-green mb-2 flex items-center">
+                    <span class="mr-2 text-ram-accent text-2xl">✨</span> 2. Fraternidad Plural
+                </h3>
+                <p class="text-gray-600">Rechazamos toda discriminación. Fomentamos el trato digno, la escucha activa y la empatía para resolver conflictos y apoyar a grupos vulnerables.</p>
+            </div>
+
+            <!-- PRINCIPIO 3: HORIZONTALIDAD (El más importante después de Bio) -->
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-ram-accent transition duration-150 hover:shadow-xl">
+                <h3 class="text-xl font-bold text-ram-green mb-2 flex items-center">
+                    <span class="mr-2 text-ram-accent text-2xl">⚖️</span> 3. Horizontalidad
+                </h3>
+                <p class="text-gray-600">Rechazamos las jerarquías rígidas. La toma de decisiones es colectiva y todas las voces tienen igual peso, distribuyendo la autoridad.</p>
+            </div>
+
+            <!-- PRINCIPIO 4: BIO-COEXISTENCIA (El más importante) -->
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-ram-accent transition duration-150 hover:shadow-xl">
+                <h3 class="text-xl font-bold text-ram-green mb-2 flex items-center">
+                    <span class="mr-2 text-ram-accent text-2xl">🌳</span> 4. Bio-Coexistencia
+                </h3>
+                <p class="text-gray-600">Nuestro compromiso es fomentar el equilibrio con el medio ambiente, respetar toda clase de vida y coexistir con otros seres sintientes.</p>
+            </div>
+            
+            <!-- PRINCIPIO 5: PENSAMIENTO CRÍTICO -->
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-ram-light transition duration-150 hover:shadow-xl">
+                <h3 class="text-xl font-bold text-ram-green mb-2 flex items-center">
+                    <span class="mr-2 text-ram-accent text-2xl">🔍</span> 5. Pensamiento Crítico
+                </h3>
+                <p class="text-gray-600">Cuestionamos los sistemas de opresión. Priorizamos el estudio colaborativo de problemas sociales desde múltiples perspectivas.</p>
+            </div>
+            
+            <!-- PRINCIPIO 6: LIBRE PACTO -->
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-ram-light transition duration-150 hover:shadow-xl">
+                <h3 class="text-xl font-bold text-ram-green mb-2 flex items-center">
+                    <span class="mr-2 text-ram-accent text-2xl">✅</span> 6. Libre Pacto
+                </h3>
+                <p class="text-gray-600">Todo miembro elige voluntariamente adherirse a los acuerdos de RAM y se compromete a respetarlos y darles continuidad.</p>
+            </div>
+            
+            <!-- PRINCIPIO 7: LIBRE PARTICIPACIÓN -->
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-ram-light transition duration-150 hover:shadow-xl">
+                <h3 class="text-xl font-bold text-ram-green mb-2 flex items-center">
+                    <span class="mr-2 text-ram-accent text-2xl">🚀</span> 7. Libre Participación
+                </h3>
+                <p class="text-gray-600">Integración a proyectos, asambleas o espacios según capacidades e intereses. La participación debe ser coordinada y responsable.</p>
+            </div>
+            
+            <!-- PRINCIPIO 8: LIBRE EXPRESIÓN -->
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-ram-light transition duration-150 hover:shadow-xl">
+                <h3 class="text-xl font-bold text-ram-green mb-2 flex items-center">
+                    <span class="mr-2 text-ram-accent text-2xl">🗣️</span> 8. Libre Expresión
+                </h3>
+                <p class="text-gray-600">Toda voz es bienvenida, incluso las de desacuerdo, siempre que el diálogo se ejerza con fraternidad y respeto mutuo.</p>
+            </div>
+
+            <!-- PRINCIPIO 9: PROACTIVIDAD -->
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-ram-light transition duration-150 hover:shadow-xl">
+                <h3 class="text-xl font-bold text-ram-green mb-2 flex items-center">
+                    <span class="mr-2 text-ram-accent text-2xl">💡</span> 9. Proactividad
+                </h3>
+                <p class="text-gray-600">Promovemos tomar la iniciativa para generar cambios positivos o resolver problemas, en lugar de solo reaccionar a las circunstancias.</p>
+            </div>
+
+            <!-- PRINCIPIO 10: CORRESPONSABILIDAD -->
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-ram-light transition duration-150 hover:shadow-xl">
+                <h3 class="text-xl font-bold text-ram-green mb-2 flex items-center">
+                    <span class="mr-2 text-ram-accent text-2xl">🤲</span> 10. Corresponsabilidad
+                </h3>
+                <p class="text-gray-600">Los miembros tienen autonomía para actuar, pero deben rendir cuentas a la comunidad de RAM y asumir las consecuencias de sus acciones.</p>
+            </div>
+
+            <!-- PRINCIPIO 11: TRANSPARENCIA -->
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-ram-light transition duration-150 hover:shadow-xl">
+                <h3 class="text-xl font-bold text-ram-green mb-2 flex items-center">
+                    <span class="mr-2 text-ram-accent text-2xl">📊</span> 11. Transparencia
+                </h3>
+                <p class="text-gray-600">Cualquier miembro puede acceder a información sobre decisiones, finanzas o proyectos. Los datos se documentan y comparten de forma clara.</p>
+            </div>
+
+            <!-- PRINCIPIO 12: DESARROLLO SOCIAL -->
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-ram-light transition duration-150 hover:shadow-xl">
+                <h3 class="text-xl font-bold text-ram-green mb-2 flex items-center">
+                    <span class="mr-2 text-ram-accent text-2xl">🏘️</span> 12. Desarrollo Social
+                </h3>
+                <p class="text-gray-600">Buscamos transformar contextos. Nuestros proyectos abordan causas urgentes desde la acción concreta y la incidencia política.</p>
+            </div>
+        </div>
+        
+    </main>
+
+    <!-- FOOTER: Llamada a la acción final y redes sociales -->
+    <footer class="w-full mt-12 py-8 bg-ram-green text-white">
+        <div class="max-w-4xl mx-auto text-center px-4">
+            <h3 class="text-2xl font-bold mb-3">Únete a la Causa</h3>
+            <p class="text-gray-300 mb-6">El cambio comienza con la acción. Síguenos para ver nuestros proyectos en tiempo real.</p>
+            
+            <a href="https://www.instagram.com/reddeapoyomutuo/" target="_blank" 
+               class="inline-flex items-center space-x-2 bg-ram-accent text-ram-green font-bold py-2 px-6 rounded-full hover:bg-white transition duration-200">
+                <!-- Icono de Instagram simple (usando SVG inline) -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+                <span>@reddeapoyomutuo</span>
+            </a>
+
+            <p class="text-xs text-gray-400 mt-6">
+                &copy; 2025 Red de Apoyo Mutuo (RAM). Hecho con Horizontalidad y Bio-Coexistencia.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
